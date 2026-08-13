@@ -1,1 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#090909">
+
+    <title>For My Students — A Memory to Keep</title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+
+<body>
+
+
+<!-- =================================
+     INTRO SCREEN
+================================= -->
+
+<div class="intro-screen" id="introScreen">
+
+    <div class="intro-glow"></div>
+
+    <div class="intro-content">
+
+        <div class="intro-symbol">
+            ✦
+        </div>
+
+        <p class="intro-small">
+            E-HUB • INTERNSHIP 2026
+        </p>
+
+        <h1>
+            For The Students
+            <span>Who Became More Than Students.</span>
+        </h1>
+
+        <div class="intro-line"></div>
+
+        <p class="intro-text">
+            Some journeys end, but the people we meet
+            along the way remain in our hearts.
+        </p>
+
+        <button
+            class="enter-btn"
+            id="enterBtn">
+
+            Open This Memory
+
+            <span>→</span>
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- =================================
+     MAIN WEBSITE
+================================= -->
+
+<main id="mainContent">
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-orb orb-one"></div>
+        <div class="hero-orb orb-two"></div>
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                A LITTLE SOMETHING FOR YOU
+            </p>
+
+            <h1>
+                To My
+                <span>Wonderful Students</span>
+            </h1>
+
+            <p class="hero-description">
+
+                Two months may sound like a short time,
+                but sometimes even a short journey leaves
+                memories that stay forever.
+
+            </p>
+
+            <div class="scroll-indicator">
+
+                <span></span>
+
+                Choose your name
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- STUDENTS -->
+
+    <section class="students-section">
+
+        <div class="section-heading reveal">
+
+            <p class="eyebrow">
+                YOUR LITTLE SURPRISE
+            </p>
+
+            <h2>
+                Find your
+                <em>name.</em>
+            </h2>
+
+            <p>
+                Every student has a different memory,
+                a different personality and a special
+                place in this journey.
+            </p>
+
+        </div>
+
+
+        <div
+            class="students-grid"
+            id="studentsGrid">
+
+
+            <!-- Wahib -->
+
+            <button
+                class="student-card reveal"
+                data-student="wahib">
+
+                <span class="card-number">
+                    01
+                </span>
+
+                <span class="card-flower">
+                    ✿
+                </span>
+
+                <span class="student-name">
+                    Wahib
+                </span>
+
+                <span class="open-text">
+                    Open your surprise →
+                </span>
+
+            </button>
+
+
+
+            <!-- Bilawal -->
+
+            <button
+                class="student-card reveal"
+                data-student="bilawal">
+
+                <span class="card-number">
+                    02
+                </span>
+
+                <span class="card-flower">
+                    ❀
+                </span>
+
+                <span class="student-name">
+                    Bilawal
+                </span>
+
+                <span class="open-text">
+                    Open your surprise →
+                </span>
+
+            </button>
+
+
+
+            <!-- Sami -->
+
+            <button
+                class="student-card reveal"
+                data-student="sami">
+
+                <span class="card-number">
+                    03
+                </span>
+
+                <span class="card-flower">
+                    ✿
+                </span>
+
+                <span class="student-name">
+                    Sami
+                </span>
+
+                <span class="open-text">
+                    Open your surprise →
+                </span>
+
+            </button>
+
+
+
+            <!-- Bilal -->
+
+            <button
+                class="student-card reveal"
+                data-student="bilal">
+
+                <span class="card-number">
+                    04
+                </span>
+
+                <span class="card-flower">
+                    ❁
+                </span>
+
+                <span class="student-name">
+                    Bilal
+                </span>
+
+                <span class="open-text">
+                    Open your surprise →
+                </span>
+
+            </button>
+
+
+
+            <!-- Sana -->
+
+            <button
+                class="student-card reveal"
+                data-student="sana">
+
+                <span class="card-number">
+                    05
+                </span>
+
+                <span class="card-flower">
+                    ✿
+                </span>
+
+                <span class="student-name">
+                    Sana
+                </span>
+
+                <span class="open-text">
+                    Open your surprise →
+                </span>
+
+            </button>
+
+
+
+            <!-- Safa -->
+
+            <button
+                class="student-card reveal"
+                data-student="safa">
+
+                <span class="card-number">
+                    06
+                </span>
+
+                <span class="card-flower">
+                    ❀
+                </span>
+
+                <span class="student-name">
+                    Safa
+                </span>
+
+                <span class="open-text">
+                    Open your surprise →
+                </span>
+
+            </button>
+
+
+
+            <!-- Bareera -->
+
+            <button
+                class="student-card reveal"
+                data-student="bareera">
+
+                <span class="card-number">
+                    07
+                </span>
+
+                <span class="card-flower">
+                    ❁
+                </span>
+
+                <span class="student-name">
+                    Bareera
+                </span>
+
+                <span class="open-text">
+                    Open your surprise →
+                </span>
+
+            </button>
+
+
+
+            <!-- Manahil -->
+
+            <button
+                class="student-card reveal"
+                data-student="manahil">
+
+                <span class="card-number">
+                    08
+                </span>
+
+                <span class="card-flower">
+                    ✿
+                </span>
+
+                <span class="student-name">
+                    Manahil
+                </span>
+
+                <span class="open-text">
+                    Open your surprise →
+                </span>
+
+            </button>
+
+
+
+            <!-- Ayesha -->
+
+            <button
+                class="student-card reveal"
+                data-student="ayesha">
+
+                <span class="card-number">
+                    09
+                </span>
+
+                <span class="card-flower">
+                    ❀
+                </span>
+
+                <span class="student-name">
+                    Ayesha
+                </span>
+
+                <span class="open-text">
+                    Open your surprise →
+                </span>
+
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- COMMON MEMORY -->
+
+    <section class="memory-section">
+
+        <div class="memory-inner reveal">
+
+            <div class="quote-symbol">
+                “
+            </div>
+
+            <h2>
+                You were never
+                <span>just my students.</span>
+            </h2>
+
+            <p>
+
+                Aap mere students se kahin barh kar thay.
+                Aap mere doston ki tarah thay, aur jis tarah
+                aap meri is journey ka hissa bane,
+                aap hamesha mere dil mein rahoge.
+
+            </p>
+
+            <div class="memory-line"></div>
+
+            <p class="memory-small">
+
+                Two months. Countless moments.
+                One beautiful memory.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FINAL -->
+
+    <section class="final-section">
+
+        <div class="final-inner reveal">
+
+            <p class="eyebrow">
+                UNTIL WE MEET AGAIN
+            </p>
+
+            <h2>
+                Some chapters end.
+                <span>Some memories don't.</span>
+            </h2>
+
+            <p>
+
+                Aap ke sath do mahine ka ye safar
+                bohat khoobsurat raha.
+                Thank you for making these days
+                worth remembering.
+
+            </p>
+
+            <div class="final-heart">
+                ♡
+            </div>
+
+            <small>
+                With love & gratitude
+            </small>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            E-Hub Institute • Internship 2026
+        </p>
+
+        <span>
+            Made with memories.
+        </span>
+
+    </footer>
+
+
+</main>
+
+
+
+<!-- =================================
+     SURPRISE MODAL
+================================= -->
+
+<div
+    class="surprise"
+    id="surprise">
+
+
+    <!-- floating flowers -->
+
+    <div class="flower-layer"
+        id="flowerLayer">
+    </div>
+
+
+    <button
+        class="close-btn"
+        id="closeBtn">
+
+        ×
+
+    </button>
+
+
+    <div class="surprise-content">
+
+
+        <div class="surprise-flower"
+            id="surpriseFlower">
+
+            ✿
+
+        </div>
+
+
+        <p class="surprise-label">
+            A LITTLE SURPRISE FOR
+        </p>
+
+
+        <h2 id="surpriseName">
+            Your Name
+        </h2>
+
+
+        <div class="surprise-line"></div>
+
+
+        <p class="surprise-title"
+            id="surpriseTitle">
+
+            The Beautiful Soul
+
+        </p>
+
+
+        <div class="qualities"
+            id="qualities">
+
+        </div>
+
+
+        <div class="letter">
+
+            <p id="personalMessage">
+            </p>
+
+        </div>
+
+
+        <p class="final-message">
+
+            You will always have
+            <span>a place in my heart.</span>
+
+        </p>
+
+
+        <button
+            class="close-memory"
+            id="closeMemory">
+
+            Keep this memory ♡
+
+        </button>
+
+
+    </div>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
